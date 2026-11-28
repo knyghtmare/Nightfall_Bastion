@@ -3,6 +3,8 @@ Nightfall Bastion
 
 v1.0.4
 --> fixed a missing portrait bug
+--> fix typo in crusader recruit list at turn 18
+--> updated Bengali translation
 
 v1.0.3
 --> Fix ability blitz not working properly
